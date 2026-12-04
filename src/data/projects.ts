@@ -78,7 +78,7 @@ export const projects: Project[] = [
       'AI riddles & shareable hunt codes (Groq Gemma 2)',
     ],
     github: 'https://github.com/iqbhavya/LeafLock',
-    live: 'https://rentra-ila8.onrender.com',
+    live: 'https://leaflock.onrender.com/',
     featured: false,
     previewCaption: 'Flow illustration · based on the current application',
     detail:
